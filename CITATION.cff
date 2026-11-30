@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "chamber-node: sensor node and analysis for sealed biological chambers"
+abstract: "CircuitPython firmware for a carbon dioxide, oxygen, pressure, temperature, and humidity node, a serial logger, gas exchange analysis, and a benchtop kit design."
+type: software
+version: 0.1.0
+date-released: 2026-11-30
+license: MIT
+authors:
+  - family-names: Souza
+    given-names: Cameron
+    orcid: "https://orcid.org/0009-0006-0296-3697"
+    affiliation: "Oregon State University"

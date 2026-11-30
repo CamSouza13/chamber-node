@@ -1,0 +1,16 @@
+# Copy to settings.toml on the CIRCUITPY drive and edit.
+CHAMBER_ID = "chamber-1"
+NODE_ID = "node-1"
+INTERVAL_S = "60"
+
+# I2C addresses. The SEN0322 address is set by its DIP switch (0x70 to 0x73).
+# The BME280 is 0x77, or 0x76 with the address jumper closed.
+O2_ADDRESS = "0x73"
+BME280_ADDRESS = "0x77"
+
+# Optional network upload to a chamberlog telemetry service.
+# Leave these out to log over USB serial only.
+# CIRCUITPY_WIFI_SSID = "network name"
+# CIRCUITPY_WIFI_PASSWORD = "network password"
+# SERVICE_URL = "https://telemetry.example.org/api/readings"
+# SERVICE_TOKEN = "the CHAMBERLOG_TOKEN of the service"
